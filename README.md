@@ -38,17 +38,16 @@ Website phù hợp với sinh viên, nhân viên văn phòng và những cá nh�
 - **Công cụ:** Visual Studio Code, Composer, NPM, Vite và XAMPP.
 - **Môi trường chạy:** MySQL chạy bằng XAMPP; Laravel chạy bằng PHP Artisan Development Server.
 
-## Cấu trúc dự án
+## 4. CẤU TRÚC THƯ MỤC DỰ ÁN
 
-```text
-.
-├── scr/                 # Mã nguồn website Laravel
-├── setup/               # File cơ sở dữ liệu và hướng dẫn cài đặt
-├── thesis/              # Tài liệu báo cáo, phụ lục và bài trình bày
-├── progress-report/     # Báo cáo tiến độ thực hiện
-├── poster-assets/       # Tài nguyên poster của đề tài
-└── README.md            # Tài liệu giới thiệu và hướng dẫn chạy dự án
-```
+Để thuận tiện cho việc theo dõi, kiểm tra và bổ sung tài liệu, dự án được tổ chức theo các thư mục chính sau:
+
+- 📁 **`scr/`**: Chứa toàn bộ mã nguồn website MoneyFlow được xây dựng bằng Laravel, bao gồm phần xử lý nghiệp vụ, giao diện Blade, cơ sở dữ liệu, định tuyến và các tài nguyên Front-end.
+- 📁 **`thesis/`**: Chứa các tài liệu phục vụ đồ án như báo cáo, phụ lục, file PDF, bài trình bày và poster. Các file chưa hoàn thiện được đặt sẵn bằng file `note` để bổ sung sau.
+- 📁 **`setup/`**: Chứa file cơ sở dữ liệu `quanlythuchi_db.sql`, dùng để tạo các bảng và dữ liệu cần thiết khi cài đặt website trên máy mới.
+- 📁 **`progress-report/`**: Chứa các báo cáo tiến độ thực hiện đề tài theo từng giai đoạn. File `note` được dùng làm vị trí chờ để bổ sung báo cáo chính thức.
+- 📁 **`poster-assets/`**: Chứa các tài nguyên hình ảnh, sơ đồ và file hỗ trợ thiết kế poster hoặc minh họa cho đồ án.
+- 📄 **`README.md`**: Trình bày thông tin đề tài, công nghệ sử dụng, cấu trúc dự án và hướng dẫn cài đặt, khởi chạy website.
 
 ## Hướng dẫn cài đặt và chạy
 
