@@ -122,6 +122,6 @@ php artisan serve --host=0.0.0.0 --port=8000
 
 Sau đó truy cập bằng địa chỉ IP LAN của máy tính, ví dụ `http://192.168.1.73:8000`.
 
-## Ghi chú
 
-File `.env`, thư viện `vendor`, `node_modules` và các file cache không được đưa lên GitHub. Khi cài trên máy mới, chỉ cần làm theo hướng dẫn ở trên để cài lại các thành phần cần thiết.
+
+Đồ án Cơ sở ngành - Đại học Trà Vinh 
