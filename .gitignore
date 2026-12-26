@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+**/.env
+!.env.example
+
+# PHP and Node dependencies
+vendor/
+**/vendor/
+node_modules/
+**/node_modules/
+
+# Laravel runtime files
+**/storage/framework/*
+**/storage/logs/*
+**/storage/app/private/*
+**/storage/app/public/avatars/*
+**/public/storage
+**/public/hot
+**/public/build
+
+# Local tools and operating-system files
+.idea/
+.vscode/
+.fleet/
+.DS_Store
+Thumbs.db
+*.log

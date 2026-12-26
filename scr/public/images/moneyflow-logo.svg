@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 750" role="img" aria-labelledby="title desc">
+  <title id="title">MoneyFlow - Quản lý chi tiêu</title>
+  <desc id="desc">Logo ví tiền màu hồng với chữ MoneyFlow và dòng Quản lý chi tiêu</desc>
+  <rect width="1320" height="750" fill="#fff"/>
+  <g transform="translate(455 110)">
+    <path d="M20 180 C170 210 360 180 420 60 C460 -10 380 -35 330 -50 C430 20 350 100 20 180Z" fill="#e40062"/>
+    <path d="M116 28 L55 -10 C39 -20 44 -42 62 -47 L137 -19Z" fill="#e40062" stroke="#320008" stroke-width="8"/>
+    <path d="M160 8 L145 -62 C141 -83 164 -94 178 -78 L200 -2Z" fill="#e40062" stroke="#320008" stroke-width="8"/>
+    <path d="M209 0 L245 -63 C255 -82 279 -75 280 -55 L257 16Z" fill="#e40062" stroke="#320008" stroke-width="8"/>
+    <g stroke="#320008" stroke-width="10" stroke-linejoin="round">
+      <ellipse cx="110" cy="104" rx="75" ry="38" fill="#ffc72c"/>
+      <path d="M35 104v57c0 22 34 40 75 40s75-18 75-40v-57" fill="#ffbd23"/>
+      <ellipse cx="110" cy="160" rx="75" ry="38" fill="#ffca2d"/>
+      <path d="M158 68 L284 5 Q330 -17 345 32 L360 120 Q370 168 324 183 L151 197 Q105 200 101 155 L92 103 Q88 72 158 68Z" fill="#f779ae"/>
+      <path d="M158 68 L290 17 Q332 2 344 38 L350 56 L158 96 Q127 101 122 82 Q120 75 158 68Z" fill="#ff91c1"/>
+      <path d="M263 101 h51 q25 0 25 25 v22 q0 25-25 25h-51q-25 0-25-25v-22q0-25 25-25Z" fill="#e60061"/>
+      <circle cx="270" cy="137" r="13" fill="#fff" stroke="none"/>
+      <circle cx="168" cy="143" r="42" fill="#ffc92b"/>
+      <circle cx="168" cy="143" r="27" fill="#ffd94b" stroke="#e49b00" stroke-width="5"/>
+    </g>
+    <text x="168" y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="900" fill="#a96a00">$</text>
+  </g>
+  <text x="53" y="515" font-family="Arial Black,Arial,sans-serif" font-size="170" font-weight="900" letter-spacing="-8" fill="#050505">Money</text>
+  <text x="754" y="515" font-family="Arial Black,Arial,sans-serif" font-size="170" font-weight="900" letter-spacing="-8" fill="#e40062">Flow</text>
+  <g fill="#e40062">
+    <rect x="235" y="605" width="148" height="9" rx="5"/>
+    <rect x="937" y="605" width="148" height="9" rx="5"/>
+  </g>
+  <text x="660" y="635" text-anchor="middle" font-family="Arial,sans-serif" font-size="62" font-weight="700" font-style="italic" fill="#050505">Quản lý chi tiêu</text>
+</svg>

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="3000" viewBox="0 0 2000 3000">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#fff6f8"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff0f4"/>
+      <stop offset="1" stop-color="#ffe3ed"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f45586"/>
+      <stop offset="1" stop-color="#d93662"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#14213d" flood-opacity="0.10"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#14213d" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="dashClip"><rect x="90" y="1694" width="1090" height="460" rx="24"/></clipPath>
+    <clipPath id="reportClip"><rect x="1230" y="1694" width="680" height="340" rx="24"/></clipPath>
+    <style>
+      .ink{fill:#14213d}.muted{fill:#69758b}.pink{fill:#ed4f7b}.pinkDark{fill:#d93662}.white{fill:#fff}.teal{fill:#16a9b9}
+      .eyebrow{font:800 24px Arial,Segoe UI,sans-serif;letter-spacing:2.5px}.h1{font:900 62px Arial,Segoe UI,sans-serif;letter-spacing:-1.2px}.h2{font:900 38px Arial,Segoe UI,sans-serif}.h3{font:800 28px Arial,Segoe UI,sans-serif}.body{font:400 25px Arial,Segoe UI,sans-serif}.bodyBold{font:800 25px Arial,Segoe UI,sans-serif}.small{font:400 21px Arial,Segoe UI,sans-serif}.smallBold{font:800 21px Arial,Segoe UI,sans-serif}.tiny{font:400 18px Arial,Segoe UI,sans-serif}
+    </style>
+  </defs>
+
+  <rect width="2000" height="3000" fill="url(#bg)"/>
+  <circle cx="1880" cy="160" r="220" fill="#ffd6e2" opacity="0.55"/>
+  <circle cx="1760" cy="300" r="110" fill="#fff" opacity="0.75"/>
+  <path d="M0 720 C370 580 550 760 920 640 C1330 507 1550 600 2000 450 L2000 0 L0 0Z" fill="url(#hero)" opacity="0.75"/>
+  <rect x="0" y="0" width="20" height="3000" fill="#ed4f7b"/>
+
+  <!-- Header -->
+  <rect x="75" y="48" width="1840" height="620" rx="38" fill="#ffffff" filter="url(#shadow)"/>
+  <image x="100" y="86" width="360" height="205" preserveAspectRatio="xMidYMid meet" xlink:href="../scr/public/images/moneyflow-logo.svg"/>
+  <image x="1730" y="72" width="132" height="132" preserveAspectRatio="xMidYMid meet" xlink:href="docx-media/image1.png"/>
+  <text x="500" y="112" class="eyebrow pinkDark">BÁO CÁO THỰC TẬP ĐỒ ÁN CƠ SỞ NGÀNH</text>
+  <text x="500" y="155" class="smallBold ink">TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ · KHOA CÔNG NGHỆ THÔNG TIN</text>
+  <line x1="500" y1="180" x2="1650" y2="180" stroke="#f5bfd0" stroke-width="3"/>
+  <text x="500" y="270" class="h1 ink">TÌM HIỂU VÀ ỨNG DỤNG JAVASCRIPT</text>
+  <text x="500" y="340" class="h1 ink">TRONG XÂY DỰNG ỨNG DỤNG QUẢN LÝ</text>
+  <text x="500" y="410" class="h1 pinkDark">CHI TIÊU CÁ NHÂN</text>
+  <rect x="500" y="460" width="1035" height="58" rx="29" fill="#fff1f5"/>
+  <text x="535" y="498" class="bodyBold pinkDark">Lê Thị Tuyết Trinh</text>
+  <text x="950" y="498" class="body ink">DA24TTD · MSSV: 110124260</text>
+  <text x="500" y="565" class="small ink">GVHD: <tspan font-weight="800">TS. Đoàn Phước Miền</tspan></text>
+  <text x="500" y="603" class="small muted">Vĩnh Long · 2026</text>
+
+  <!-- Problem + objective -->
+  <rect x="90" y="730" width="900" height="430" rx="30" fill="#ffffff" filter="url(#softShadow)"/>
+  <rect x="90" y="730" width="12" height="430" rx="6" fill="#ed4f7b"/>
+  <text x="135" y="800" class="h2 ink">BỐI CẢNH &amp; MỤC TIÊU</text>
+  <text x="135" y="855" class="body ink">Ghi chép thủ công khiến người dùng khó tra cứu,</text>
+  <text x="135" y="892" class="body ink">phân loại và tổng hợp dòng tiền hằng ngày.</text>
+  <circle cx="147" cy="959" r="10" fill="#ed4f7b"/><text x="178" y="968" class="bodyBold ink">Số hóa quy trình thu – chi trên nền tảng Web</text>
+  <circle cx="147" cy="1016" r="10" fill="#ed4f7b"/><text x="178" y="1025" class="bodyBold ink">Tự động tính số dư và phân loại giao dịch</text>
+  <circle cx="147" cy="1073" r="10" fill="#ed4f7b"/><text x="178" y="1082" class="bodyBold ink">Trực quan hóa báo cáo để hỗ trợ quyết định</text>
+  <text x="135" y="1128" class="small muted">Đối tượng hướng đến: sinh viên, nhân viên văn phòng</text>
+  <text x="135" y="1157" class="small muted">và cá nhân cần quản lý tài chính đơn giản.</text>
+
+  <rect x="1020" y="730" width="890" height="430" rx="30" fill="url(#pink)" filter="url(#softShadow)"/>
+  <text x="1065" y="800" class="h2 white">GIẢI PHÁP ĐỀ XUẤT</text>
+  <text x="1065" y="858" class="body white">Một website tập trung cho phép người dùng:</text>
+  <g transform="translate(1065 918)">
+    <rect width="238" height="118" rx="22" fill="#ffffff" opacity="0.96"/>
+    <text x="119" y="47" text-anchor="middle" font-size="34" fill="#ed4f7b">↕</text><text x="119" y="85" text-anchor="middle" class="smallBold ink">Ghi nhận thu – chi</text>
+  </g>
+  <g transform="translate(1333 918)">
+    <rect width="238" height="118" rx="22" fill="#ffffff" opacity="0.96"/>
+    <text x="119" y="47" text-anchor="middle" font-size="34" fill="#ed4f7b">◌</text><text x="119" y="85" text-anchor="middle" class="smallBold ink">Quản lý danh mục</text>
+  </g>
+  <g transform="translate(1601 918)">
+    <rect width="238" height="118" rx="22" fill="#ffffff" opacity="0.96"/>
+    <text x="119" y="47" text-anchor="middle" font-size="34" fill="#ed4f7b">▥</text><text x="119" y="85" text-anchor="middle" class="smallBold ink">Báo cáo trực quan</text>
+  </g>
+  <text x="1065" y="1105" class="body white">Kết quả: người dùng nắm bắt dòng tiền nhanh hơn,</text>
+  <text x="1065" y="1142" class="body white">điều chỉnh thói quen chi tiêu khoa học hơn.</text>
+
+  <!-- Architecture -->
+  <text x="90" y="1250" class="h2 ink">KIẾN TRÚC &amp; CÔNG NGHỆ</text>
+  <text x="90" y="1294" class="small muted">Mô hình MVC giúp tách biệt dữ liệu, nghiệp vụ và giao diện; biểu đồ hỗ trợ phân tích theo thời gian.</text>
+  <rect x="90" y="1330" width="1820" height="250" rx="30" fill="#ffffff" filter="url(#softShadow)"/>
+  <g transform="translate(145 1390)">
+    <rect width="250" height="125" rx="22" fill="#fff1f5" stroke="#f5bfd0" stroke-width="2"/>
+    <text x="125" y="50" text-anchor="middle" class="h3 pinkDark">NGƯỜI DÙNG</text><text x="125" y="86" text-anchor="middle" class="small ink">Giao diện Web</text>
+  </g>
+  <path d="M415 1452 H510" stroke="#ed4f7b" stroke-width="6" marker-end="url(#arrow)"/>
+  <g transform="translate(530 1390)">
+    <rect width="350" height="125" rx="22" fill="#14213d"/>
+    <text x="175" y="50" text-anchor="middle" class="h3 white">LARAVEL MVC</text><text x="175" y="86" text-anchor="middle" class="small white">PHP · Blade · Eloquent</text>
+  </g>
+  <path d="M900 1452 H995" stroke="#ed4f7b" stroke-width="6" marker-end="url(#arrow)"/>
+  <g transform="translate(1015 1390)">
+    <rect width="300" height="125" rx="22" fill="#e8f8fa" stroke="#b9e8ed" stroke-width="2"/>
+    <text x="150" y="50" text-anchor="middle" class="h3 teal">MYSQL</text><text x="150" y="86" text-anchor="middle" class="small ink">Users · Categories</text>
+  </g>
+  <path d="M1335 1452 H1430" stroke="#ed4f7b" stroke-width="6" marker-end="url(#arrow)"/>
+  <g transform="translate(1450 1390)">
+    <rect width="350" height="125" rx="22" fill="#fff6e5" stroke="#f8d89a" stroke-width="2"/>
+    <text x="175" y="50" text-anchor="middle" class="h3" fill="#b97b00">CHART.JS</text><text x="175" y="86" text-anchor="middle" class="small ink">Doughnut · Line · Bar</text>
+  </g>
+  <g transform="translate(210 1518)"><rect width="260" height="40" rx="20" fill="#f7f5f7"/><text x="130" y="27" text-anchor="middle" class="tiny muted">Bootstrap 5 · Responsive</text></g>
+  <g transform="translate(650 1518)"><rect width="260" height="40" rx="20" fill="#f7f5f7"/><text x="130" y="27" text-anchor="middle" class="tiny muted">PHP 8.x · Laravel 12.x</text></g>
+  <g transform="translate(1090 1518)"><rect width="260" height="40" rx="20" fill="#f7f5f7"/><text x="130" y="27" text-anchor="middle" class="tiny muted">MySQL · CRUD thu/chi</text></g>
+  <g transform="translate(1530 1518)"><rect width="260" height="40" rx="20" fill="#f7f5f7"/><text x="130" y="27" text-anchor="middle" class="tiny muted">VS Code · XAMPP</text></g>
+
+  <!-- Screenshots -->
+  <text x="90" y="1650" class="h2 ink">KẾT QUẢ GIAO DIỆN</text>
+  <text x="1230" y="1650" class="smallBold pinkDark">Dashboard &amp; báo cáo theo dữ liệu giao dịch</text>
+  <rect x="70" y="1665" width="1130" height="565" rx="34" fill="#ffffff" filter="url(#shadow)"/>
+  <rect x="90" y="1694" width="1090" height="510" rx="24" fill="#fff"/>
+  <image x="90" y="1694" width="1090" height="460" preserveAspectRatio="xMidYMid slice" clip-path="url(#dashClip)" xlink:href="docx-media/image10.png"/>
+  <rect x="90" y="1694" width="1090" height="460" rx="24" fill="none" stroke="#f5bfd0" stroke-width="3"/>
+  <text x="125" y="2180" class="smallBold ink">Dashboard: tổng thu nhập · tổng chi tiêu · số dư · dòng tiền tháng</text>
+  <rect x="1210" y="1665" width="730" height="565" rx="34" fill="#ffffff" filter="url(#shadow)"/>
+  <rect x="1230" y="1694" width="680" height="340" rx="24" fill="#fff"/>
+  <image x="1230" y="1694" width="680" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#reportClip)" xlink:href="docx-media/image14.png"/>
+  <rect x="1230" y="1694" width="680" height="340" rx="24" fill="none" stroke="#f5bfd0" stroke-width="3"/>
+  <text x="1260" y="2078" class="smallBold ink">Báo cáo: cơ cấu · xu hướng · so sánh</text>
+  <text x="1260" y="2118" class="small muted">Biểu đồ và bảng chi tiết giúp nhận diện</text>
+  <text x="1260" y="2149" class="small muted">nhóm chi tiêu chiếm tỷ trọng cao.</text>
+  <rect x="1260" y="2170" width="220" height="38" rx="19" fill="#fff1f5"/><text x="1370" y="2195" text-anchor="middle" class="tiny pinkDark">Trực quan dữ liệu</text>
+  <rect x="1495" y="2170" width="220" height="38" rx="19" fill="#e8f8fa"/><text x="1605" y="2195" text-anchor="middle" class="tiny teal">Dễ theo dõi</text>
+
+  <!-- Results -->
+  <text x="90" y="2385" class="h2 ink">KẾT QUẢ &amp; ĐÓNG GÓP</text>
+  <rect x="90" y="2420" width="560" height="275" rx="28" fill="#ffffff" filter="url(#softShadow)"/>
+  <text x="135" y="2482" class="h3 pinkDark">CHỨC NĂNG HOÀN THÀNH</text>
+  <text x="135" y="2532" class="body ink">Đăng ký · đăng nhập · danh mục</text>
+  <text x="135" y="2573" class="body ink">CRUD thu nhập và chi tiêu</text>
+  <text x="135" y="2614" class="body ink">Báo cáo theo tháng, năm</text>
+  <text x="135" y="2655" class="body ink">Responsive trên máy tính và điện thoại</text>
+
+  <rect x="690" y="2420" width="560" height="275" rx="28" fill="#ffffff" filter="url(#softShadow)"/>
+  <text x="735" y="2482" class="h3 pinkDark">ĐÁNH GIÁ THỰC NGHIỆM</text>
+  <text x="735" y="2532" class="body ink">15 trường hợp kiểm thử hộp đen</text>
+  <text x="735" y="2573" class="body ink">Dữ liệu cập nhật chính xác</text>
+  <text x="735" y="2614" class="body ink">Biểu đồ phản ánh đúng giao dịch</text>
+  <text x="735" y="2655" class="body ink">Giao diện tối giản, dễ thao tác</text>
+
+  <rect x="1290" y="2420" width="620" height="275" rx="28" fill="#14213d" filter="url(#softShadow)"/>
+  <text x="1335" y="2482" class="h3 white">HƯỚNG PHÁT TRIỂN</text>
+  <text x="1335" y="2532" class="body white">Ứng dụng di động đa nền tảng</text>
+  <text x="1335" y="2573" class="body white">OCR hóa đơn &amp; gợi ý bằng AI</text>
+  <text x="1335" y="2614" class="body white">Open Banking và đồng bộ dữ liệu</text>
+  <text x="1335" y="2655" class="body white">Ngân sách và cảnh báo thông minh</text>
+
+  <!-- Footer -->
+  <rect x="90" y="2780" width="1820" height="125" rx="30" fill="#fff1f5"/>
+  <image x="135" y="2803" width="170" height="86" preserveAspectRatio="xMidYMid meet" xlink:href="../scr/public/images/moneyflow-logo.svg"/>
+  <text x="350" y="2842" class="smallBold ink">MONEYFLOW · QUẢN LÝ CHI TIÊU</text>
+  <text x="350" y="2875" class="small muted">Số hóa ghi chép · trực quan hóa dòng tiền · hỗ trợ quyết định tài chính</text>
+  <text x="1830" y="2845" text-anchor="end" class="smallBold pinkDark">ĐỒ ÁN CƠ SỞ NGÀNH</text>
+  <text x="1830" y="2878" text-anchor="end" class="small muted">Khoa Công nghệ Thông tin · 2026</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ed4f7b"/>
+    </marker>
+  </defs>
+</svg>
