@@ -40,7 +40,7 @@ Website phù hợp với sinh viên, nhân viên văn phòng và những cá nh�
 
 ## 4. CẤU TRÚC THƯ MỤC DỰ ÁN
 
-Để thuận tiện cho việc theo dõi, kiểm tra và bổ sung tài liệu, dự án được tổ chức theo các thư mục chính sau:
+Để thuận tiện cho việc chấm điểm và theo dõi, dự án được tổ chức như sau:
 
 - 📁 **`scr/`**: Chứa toàn bộ mã nguồn website MoneyFlow được xây dựng bằng Laravel, bao gồm phần xử lý nghiệp vụ, giao diện Blade, cơ sở dữ liệu, định tuyến và các tài nguyên Front-end.
 - 📁 **`thesis/`**: Chứa các tài liệu phục vụ đồ án như báo cáo, phụ lục, file PDF, bài trình bày và poster. Các file chưa hoàn thiện được đặt sẵn bằng file `note` để bổ sung sau.
