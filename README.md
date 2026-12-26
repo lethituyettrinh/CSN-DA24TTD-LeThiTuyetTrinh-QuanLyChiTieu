@@ -122,6 +122,6 @@ php artisan serve --host=0.0.0.0 --port=8000
 
 Sau đó truy cập bằng địa chỉ IP LAN của máy tính, ví dụ `http://192.168.1.73:8000`.
 
-
+#
 
 Đồ án Cơ sở ngành - Đại học Trà Vinh 
