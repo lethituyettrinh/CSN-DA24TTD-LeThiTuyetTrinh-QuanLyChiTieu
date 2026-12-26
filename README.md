@@ -8,7 +8,7 @@
 - **Mã số sinh viên:** 110124260
 - **Lớp:** DA24TTD
 - **Trường:** Đại học Trà Vinh
-- **Giảng viên hướng dẫn:** Nguyễn Hoàng Duy Thiện
+- **Giảng viên hướng dẫn:** Đoàn Phước Miền
 
 ## Giới thiệu đề tài
 
