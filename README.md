@@ -43,10 +43,9 @@ Website phù hợp với sinh viên, nhân viên văn phòng và những cá nh�
 Để thuận tiện cho việc chấm điểm và theo dõi, dự án được tổ chức như sau:
 
 - 📁 **`scr/`**: Chứa toàn bộ mã nguồn website MoneyFlow được xây dựng bằng Laravel, bao gồm phần xử lý nghiệp vụ, giao diện Blade, cơ sở dữ liệu, định tuyến và các tài nguyên Front-end.
-- 📁 **`thesis/`**: Chứa các tài liệu phục vụ đồ án như báo cáo, phụ lục, file PDF, bài trình bày và poster. Các file chưa hoàn thiện được đặt sẵn bằng file `note` để bổ sung sau.
+- 📁 **`thesis/`**: Chứa các tài liệu phục vụ đồ án như báo cáo, phụ lục, file PDF, bài trình bày và poster. 
 - 📁 **`setup/`**: Chứa file cơ sở dữ liệu `quanlythuchi_db.sql`, dùng để tạo các bảng và dữ liệu cần thiết khi cài đặt website trên máy mới.
-- 📁 **`progress-report/`**: Chứa các báo cáo tiến độ thực hiện đề tài theo từng giai đoạn. File `note` được dùng làm vị trí chờ để bổ sung báo cáo chính thức.
-- 📁 **`poster-assets/`**: Chứa các tài nguyên hình ảnh, sơ đồ và file hỗ trợ thiết kế poster hoặc minh họa cho đồ án.
+- 📁 **`progress-report/`**: Chứa các báo cáo tiến độ thực hiện đề tài theo từng giai đoạn. 
 - 📄 **`README.md`**: Trình bày thông tin đề tài, công nghệ sử dụng, cấu trúc dự án và hướng dẫn cài đặt, khởi chạy website.
 
 ## Hướng dẫn cài đặt và chạy
